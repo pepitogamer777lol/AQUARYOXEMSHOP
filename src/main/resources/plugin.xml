@@ -1,0 +1,4 @@
+name: AQUARYOXEMSHOP
+version: 1.0
+main: com.tuservidor.store.StorePlugin
+api-version: '1.21'
