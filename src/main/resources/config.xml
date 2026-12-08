@@ -1,0 +1,4 @@
+supabase-url: "https://zdtqzumyzznlorluvzag.supabase.co/rest/v1/"
+supabase-key: "sb_publishable_4bsUV0Qpyr3gO-DNKuJboQ_y73bWwzb"
+check-interval-seconds: 10
+require-player-online: true
